@@ -37,13 +37,15 @@ Columns:
 ## Installation and Setup
 
 1. Install Python and MySQL.
-2. Create the student_management database.
-3. Install the required package:
+2. Clone this repository.
+3. Create the student_management database.
+4. Install dependencies:
 
-   pip install mysql-connector-python
+   pip install -r requirements.txt
 
-4. Configure your MySQL credentials in database.py.
-5. Run the application:
+5. Create a .env file using .env.example as a template.
+6. Add your MySQL credentials to the .env file.
+7. Run the application:
 
    python main.py
 
